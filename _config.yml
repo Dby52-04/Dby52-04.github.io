@@ -23,7 +23,7 @@ research_topics:
   - Trustworthy AI
   - Uncertainty Quantification
   - AI for Healthcare
-# cv_link: assets/files/cv.pdf                # TODO: 把 CV 放到 assets/files/cv.pdf 后取消注释
+cv_link: assets/files/cv.pdf                  # 换简历时用同名文件覆盖即可
 
 # Images
 avatar: ./assets/img/avatar.jpg
