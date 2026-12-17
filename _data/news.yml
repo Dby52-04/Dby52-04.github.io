@@ -1,6 +1,6 @@
 # 新闻，新的加在最上面。text 里可以用 Markdown，比如 [链接文字](https://...)
 - date: Dec 2026
-  text: "Our paper *From Uncertainty to Action: Learning to Steer LLM Agents* is accepted to ICLR 2027."
+  text: "Our paper *From Uncertainty to Action* is accepted to ICLR 2027."
 
 - date: Sep 2026
   text: Our paper UMAS is accepted to NeurIPS 2026.
