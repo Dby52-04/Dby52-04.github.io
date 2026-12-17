@@ -5,6 +5,11 @@
 # 可选：link（标题链接到哪里；不填就链接到 pdf）
 # 可选：notes（显示在会议名后面，比如 Oral、Spotlight）
 main:
+  - title: "From Uncertainty to Action: Learning to Steer LLM Agents"
+    authors: <strong>Hanwen Li</strong>, Jinhao Duan, Guanhua Zhu, Junchi Lu, Bo Shen, Chenxi Yuan, Kaidi Xu
+    venue: International Conference on Learning Representations (ICLR), 2027
+    pdf: https://arxiv.org/pdf/2610.09115
+    link: https://arxiv.org/abs/2610.09115
 
   - title: "UMAS: System-Level Uncertainty Quantification for Multi-Agent LLM Systems"
     authors: <strong>Hanwen Li</strong>, Jinhao Duan, Xiaoshuang Shi, Yue Zhang, Tianlong Chen, Kaidi Xu, Chenxi Yuan
@@ -18,9 +23,3 @@ main:
     venue: npj Artificial Intelligence, 2026
     pdf: https://www.nature.com/articles/s44387-026-00141-y.pdf
     code: https://github.com/Dby52-04/SURE
-
-  - title: "From Uncertainty to Action: Learning to Steer LLM Agents"
-    authors: <strong>Hanwen Li</strong>, Jinhao Duan, Guanhua Zhu, Junchi Lu, Bo Shen, Chenxi Yuan, Kaidi Xu
-    venue: arXiv preprint arXiv:2610.09115, 2026
-    pdf: https://arxiv.org/pdf/2610.09115
-    link: https://arxiv.org/abs/2610.09115
