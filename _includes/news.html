@@ -1,5 +1,5 @@
-<table class="news">
+<ol class="news">
 {%- for item in site.data.news %}
-<tr><td class="when">[{{ item.date }}]</td><td>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</td></tr>
+<li><span class="when">{{ item.date }}</span><span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
 {%- endfor %}
-</table>
+</ol>

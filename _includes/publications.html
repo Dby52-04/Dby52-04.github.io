@@ -1,18 +1,22 @@
-<table class="papers">
+{%- capture icon_doc %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg>{% endcapture -%}
+{%- capture icon_code %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>{% endcapture -%}
+<ul class="papers">
 {%- for pub in site.data.publications.main %}
-{%- assign links = "" | split: "" %}
-{%- if pub.pdf %}{% capture l %}<a href="{{ pub.pdf }}">PDF</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-{%- if pub.arxiv %}{% capture l %}<a href="{{ pub.arxiv }}">arXiv</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-{%- if pub.code %}{% capture l %}<a href="{{ pub.code }}">Code</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-{%- if pub.page %}{% capture l %}<a href="{{ pub.page }}">Paper page</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-{%- if pub.bibtex %}{% capture l %}<a href="{{ pub.bibtex }}">BibTeX</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-{%- if pub.doi %}{% capture l %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
-<tr><td>
-  {%- assign tlink = pub.link | default: pub.pdf %}
-  <span class="ptitle">{% if tlink %}<a href="{{ tlink }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</span><br>
-  {{ pub.authors }}<br>
-  <span class="venue">{{ pub.venue }}</span>{% if pub.notes %} <span class="note">{{ pub.notes }}</span>{% endif %}
-  {%- if links.size > 0 %}<br>{{ links | join: " / " }}{% endif %}
-</td></tr>
+{%- assign tlink = pub.link | default: pub.pdf %}
+<li>
+  <div class="paper">
+    <h3>{% if tlink %}<a href="{{ tlink }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+    <p class="authors">{{ pub.authors }}</p>
+    <p class="venue">{{ pub.venue }}{% if pub.notes %} <span class="note">{{ pub.notes }}</span>{% endif %}</p>
+  </div>
+  <div class="plinks">
+    {%- if pub.pdf %}<a href="{{ pub.pdf }}">{{ icon_doc }}PDF</a>{% endif %}
+    {%- if pub.arxiv %}<a href="{{ pub.arxiv }}">{{ icon_doc }}arXiv</a>{% endif %}
+    {%- if pub.code %}<a href="{{ pub.code }}">{{ icon_code }}Code</a>{% endif %}
+    {%- if pub.page %}<a href="{{ pub.page }}">{{ icon_doc }}Paper page</a>{% endif %}
+    {%- if pub.bibtex %}<a href="{{ pub.bibtex }}">{{ icon_doc }}BibTeX</a>{% endif %}
+    {%- if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">{{ icon_doc }}DOI</a>{% endif -%}
+  </div>
+</li>
 {%- endfor %}
-</table>
+</ul>

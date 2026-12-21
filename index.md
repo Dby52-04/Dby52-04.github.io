@@ -10,8 +10,6 @@ layout: homepage
 
 ## Research
 
-I'm interested in trustworthy AI, uncertainty quantification, and AI for healthcare.
-
 {% include publications.html %}
 
 ## Education

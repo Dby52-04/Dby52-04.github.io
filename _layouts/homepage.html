@@ -44,7 +44,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Source+Serif+4:opsz,wght@8..60,600..700&display=swap">
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   </head>
   <body>
@@ -54,13 +54,13 @@
           <h1 class="name">{{ site.title }}</h1>
           {% capture bio %}{% include about.md %}{% endcapture %}{{ bio | markdownify }}
           {%- assign contact = "" | split: "" %}
-          {%- if site.email_link %}{% capture item %}<a href="{{ site.email_link }}">Email</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
-          {%- if site.google_scholar %}{% capture item %}<a href="{{ site.google_scholar }}">Google Scholar</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
-          {%- if site.github_link %}{% capture item %}<a href="{{ site.github_link }}">GitHub</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
+          {%- if site.email_link %}{% capture item %}<a href="{{ site.email_link }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM3.5 6.5L12 13l8.5-6.5"/></svg>Email</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
+          {%- if site.google_scholar %}{% capture item %}<a href="{{ site.google_scholar }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4L1.5 9.5 12 15l10.5-5.5zM6 12v5c3.5 3 8.500 3 12 0v-5M22.500 9.500V16"/></svg>Google Scholar</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
+          {%- if site.github_link %}{% capture item %}<a href="{{ site.github_link }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.800 4.800 0 0 0-1-3.500c3 0 6-2 6-5.500.080-1.250-.270-2.480-1-3.500.280-1.150.280-2.350 0-3.500 0 0-1 0-3 1.500-2.640-.500-5.360-.500-8 0C6 2 5 2 5 2c-.300 1.150-.300 2.350 0 3.500A5.400 5.400 0 0 0 4 9c0 3.500 3 5.500 6 5.500-.390.490-.680 1.050-.850 1.650S8.930 17.380 9 18v4M9 18c-4.510 2-5-2-7-2"/></svg>GitHub</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
           {%- if site.linkedin %}{% capture item %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
           {%- if site.twitter %}{% capture item %}<a href="{{ site.twitter }}">X</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
-          {%- if site.cv_link %}{% capture item %}<a href="{{ site.cv_link }}">CV</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
-          <p class="contact">{{ contact | join: " &nbsp;/&nbsp; " }}</p>
+          {%- if site.cv_link %}{% capture item %}<a href="{{ site.cv_link }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8M8 17h5"/></svg>CV</a>{% endcapture %}{% assign contact = contact | push: item %}{% endif %}
+          <p class="contact">{{ contact | join: " " }}</p>
         </div>
         {% if site.avatar %}<div class="photo"><img src="{{ site.avatar }}" alt="{{ site.title }}"></div>{% endif %}
       </header>
