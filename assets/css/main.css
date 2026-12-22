@@ -1,12 +1,12 @@
-/* Single-page academic layout: Lato throughout, dark titles, teal links. */
+/* Single-page academic layout: Lato throughout, blue titles and links. */
 :root {
-  --ink: #1e2e3c;      /* name, headings, paper titles */
-  --text: #394753;
-  --soft: #62707a;     /* dates, venues */
-  --link: #356c78;
-  --rule: #e5e8eb;
-  --dot: #6fa3ae;      /* news timeline */
-  --new: #e08e4f;      /* newest news item */
+  --ink: #222222;      /* name, headings, bold text */
+  --text: #222222;
+  --soft: #555555;     /* dates, venues */
+  --link: #1772d0;
+  --rule: #dddddd;
+  --dot: #1772d0;      /* news timeline */
+  --new: #f09228;      /* newest news item */
 }
 
 * { box-sizing: border-box; }
@@ -43,9 +43,9 @@ main p { margin: 0 0 16px; }
 .news li:last-child { padding-bottom: 0; }
 .news .when { white-space: nowrap; font-weight: 700; color: var(--soft); }
 .news li::before { content: ""; position: absolute; left: 6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--dot); }
-.news li::after { content: ""; position: absolute; left: 10.5px; top: 22px; bottom: -4px; width: 1px; background: #c3d0d5; }
+.news li::after { content: ""; position: absolute; left: 10.5px; top: 22px; bottom: -4px; width: 1px; background: #c5d8ee; }
 .news li:last-child::after { display: none; }
-.news li:first-child::before { background: var(--new); box-shadow: 0 0 0 5px #fbeadd; }
+.news li:first-child::before { background: var(--new); box-shadow: 0 0 0 5px #fdebd7; }
 .news li:first-child::after { top: 26px; }
 
 /* Papers: text on the left, PDF / Code on the right, hairline between entries */
@@ -53,8 +53,6 @@ main p { margin: 0 0 16px; }
 .papers li { display: grid; grid-template-columns: 1fr 132px; gap: 0 32px; padding: 24px 0; border-top: 1px solid var(--rule); }
 .papers li:first-child { border-top: 0; padding-top: 8px; }
 .papers h3 { font-size: 19px; line-height: 1.42; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
-.papers h3 a { color: inherit; }
-.papers h3 a:hover { color: var(--link); }
 .papers p { font-size: 15px; margin: 0 0 3px; }
 .papers .venue { font-style: italic; color: var(--soft); margin: 0; }
 .note { color: #b3261e; font-style: normal; font-weight: 700; }
